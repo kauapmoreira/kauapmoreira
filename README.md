@@ -9,10 +9,10 @@
 
 ## 🧠 Sobre Mim
 
-Comecei minha jornada na programação pelo **hardware**, usando **C++ em Arduino** para aplicar lógica de programação em circuitos e sensores reais. Atualmente sou estudante no SENAI-SP (Técnico em Desenvolvimento de Sistemas) e estou evoluindo para me tornar um Desenvolvedor Full Stack.
+Comecei minha jornada na programação pelo **hardware**, usando **C++ em Arduino** para aplicar lógica de programação em circuitos e sensores reais. Atualmente sou estudante no SENAI-SP (Técnico em Desenvolvimento de Sistemas), onde também venho desenvolvendo habilidades em **UX/UI Design com Figma**, evoluindo para me tornar um Desenvolvedor Full Stack.
 
 - 📍 **Local:** São Caetano do Sul, SP
-- 🎯 **Foco atual:** Lógica com C++, Redes, Banco de Dados e Web.
+- 🎯 **Foco atual:** Lógica com C++, Redes, Banco de Dados, Web e UX/UI (Figma).
 - 💼 **Buscando:** Estágio ou primeira oportunidade na área de tecnologia.
 
 <br/>
@@ -20,7 +20,7 @@ Comecei minha jornada na programação pelo **hardware**, usando **C++ em Arduin
 ## ⚙️ Tecnologias e Ferramentas
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,arduino,git,github,vscode,linux,mysql,html,css,js&theme=dark" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=cpp,arduino,git,github,vscode,linux,mysql,html,css,js,figma&theme=dark" alt="Tech Stack"/>
 </div>
 
 <br/>
